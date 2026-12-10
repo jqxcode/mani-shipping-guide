@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mani's guide: Where is my package?</title>
+  <style>
+    :root { color-scheme: light; --ink:#172b3b; --muted:#526678; --blue:#1455bd; --line:#dae3ea; --green:#08774a; --light:#f2f6fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:#eef3f8; font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { max-width:900px; margin:auto; padding:24px 18px 56px; }
+    header { background:#17345c; color:white; padding:30px; border-radius:16px; }
+    h1 { font-size:clamp(28px,5vw,40px); line-height:1.15; margin:0 0 10px; }
+    header p { margin:0; color:#e4edf9; font-size:18px; }
+    section { background:white; border:1px solid var(--line); border-radius:14px; padding:24px; margin-top:18px; box-shadow:0 2px 8px #122c4110; }
+    h2 { font-size:24px; line-height:1.25; margin:0 0 12px; }
+    h3 { font-size:19px; margin:18px 0 4px; }
+    p { margin:9px 0; }
+    ol { padding-left:1.4em; margin:10px 0; }
+    li { margin:9px 0; }
+    a { color:var(--blue); overflow-wrap:anywhere; }
+    .button { display:inline-block; padding:10px 17px; border-radius:8px; color:white; background:var(--blue); text-decoration:none; font-weight:700; }
+    .lead { font-size:20px; font-weight:700; }
+    .note { border-left:5px solid #d88a17; background:#fff8e9; padding:12px 15px; border-radius:4px; }
+    .tip { border-left:5px solid #23835b; background:#edf9f2; padding:12px 15px; border-radius:4px; }
+    .step { display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; margin-right:8px; border-radius:50%; background:#e4efff; color:var(--blue); font-size:18px; }
+    .visual { margin:16px 0 8px; border:1px solid #bacbd8; border-radius:10px; overflow:hidden; background:#fff; }
+    .visual-head { background:#eaf1f7; color:#40566c; padding:7px 12px; font-size:13px; font-weight:700; }
+    .visual-body { padding:18px; overflow-x:auto; }
+    .caption { color:var(--muted); font-size:14px; margin:4px 0 0; }
+    .mock-label { display:block; font-size:14px; color:var(--muted); margin:7px 0 2px; }
+    .field { border:1px solid #aebcc8; border-radius:5px; background:white; padding:7px 10px; max-width:340px; min-height:40px; }
+    .red { display:inline-block; color:#a51b26; font-weight:750; }
+    .arrow { color:#b91628; font-weight:800; }
+    .fake-button { display:inline-block; padding:5px 16px; color:white; background:#246db6; border-radius:4px; }
+    .green-button { display:inline-block; padding:2px 12px; color:white; background:#15804a; border-radius:4px; font-weight:700; }
+    .mock-menu { display:flex; flex-wrap:wrap; gap:9px; font-weight:700; }
+    .mock-menu span { border:1px solid #b5c5d1; padding:6px 12px; border-radius:5px; }
+    .selected { color:#a51b26; border:2px solid #b91628 !important; background:#fff5f5; }
+    .table { border-collapse:collapse; width:100%; min-width:570px; font-size:14px; }
+    .table th,.table td { border:1px solid #c8d3dd; padding:8px; text-align:left; }
+    .table th { background:#f0f4f8; }
+    .example { color:#697986; font-style:italic; font-size:14px; }
+    .status-grid { display:grid; grid-template-columns:1fr 2fr; gap:0; border-top:1px solid var(--line); }
+    .status-grid div { padding:10px 8px; border-bottom:1px solid var(--line); }
+    .status-grid div:nth-child(odd) { font-weight:700; }
+    footer { color:var(--muted); font-size:14px; padding:18px 5px 0; }
+    @media (max-width:520px) { section,header { padding:18px; } .status-grid { grid-template-columns:1fr; } .status-grid div:nth-child(odd) { border-bottom:0; padding-bottom:0; } }
+    @media print { body { background:white; } main { max-width:none; padding:0; } section { box-shadow:none; break-inside:avoid; } header { color:#102842; background:#eaf1fb; } header p { color:#304f70; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mani, where is my package?</h1>
+    <p>A simple guide to check whether your package has reached the United States or your address.</p>
+  </header>
+
+  <section>
+    <p class="lead">First, have the original package tracking number ready.</p>
+    <p>This is the number from the seller in China. It may be different from the number used for the shipment to the United States.</p>
+    <p class="note"><strong>Important:</strong> “Arrived at the warehouse” and “left the warehouse” do <strong>not</strong> mean it has arrived in the United States or at your home.</p>
+    <p class="caption">The pictures below are <strong>illustrations</strong> based on the portal's actual menu and form labels. They are not screenshots of a signed-in account. The sample numbers are made up.</p>
+  </section>
+
+  <section>
+    <h2><span class="step">1</span>Open the shipping portal and sign in</h2>
+    <ol>
+      <li>Open the <a href="http://139.196.108.20/index/user/login.html">Shanghai Yipeng shipping portal sign-in page</a>.</li>
+      <li>In <strong>账号</strong> (Account), enter the account name you were given.</li>
+      <li>In <strong>密码</strong> (Password), enter its password. Select <strong>登录</strong> (Log in).</li>
+      <li>If you cannot sign in, ask the account owner to help. Do not send your password in chat.</li>
+    </ol>
+    <div class="visual" role="img" aria-label="Illustration of the login form: account, password and log in button">
+      <div class="visual-head">ILLUSTRATION — SIGN-IN PAGE</div>
+      <div class="visual-body">
+        <strong>登录 &nbsp; Log in</strong>
+        <span class="mock-label">账号 &nbsp; Account</span><div class="field">Enter account name</div>
+        <span class="mock-label">密码 &nbsp; Password</span><div class="field">Enter password</div>
+        <p><span class="fake-button">登录</span> <span class="arrow">←</span> Select this to log in</p>
+      </div>
+    </div>
+    <p class="note"><strong>Before entering a password:</strong> The address currently opens with <code>http://</code>, which is not encrypted. Ask the portal owner for a secure address or a safe way to sign in. Do not ignore a browser security warning.</p>
+  </section>
+
+  <section>
+    <h2><span class="step">2</span>Find your original package</h2>
+    <ol>
+      <li>After signing in, select <strong>出库包裹</strong> (Packages that left the warehouse).</li>
+      <li>Find the row with your <strong>original seller tracking number</strong>. Compare the whole number, not just the last few digits.</li>
+      <li>On that same row, look for its <strong>box number</strong>, <strong>shipment name</strong> and <strong>shipment tracking number</strong>. Write these down or take a picture.</li>
+      <li>If you cannot find the number, check <strong>我的包裹</strong> (My packages) or <strong>入库包裹</strong> (Warehouse packages). A package may still be at the warehouse.</li>
+    </ol>
+    <div class="visual" role="img" aria-label="Illustration showing the outbound packages menu and matching an original tracking number to a shipment number">
+      <div class="visual-head">ILLUSTRATION — MATCH THE PACKAGE TO ITS SHIPMENT</div>
+      <div class="visual-body">
+        <div class="mock-menu"><span>我的包裹</span><span>入库包裹</span><span class="selected">出库包裹</span><span>集运列表</span></div>
+        <p class="arrow">↑ Choose 出库包裹</p>
+        <table class="table">
+          <tr><th>Original tracking number</th><th>Box</th><th>Shipment</th><th>Shipment tracking number</th></tr>
+          <tr><td class="selected">EXAMPLE-CHINA-123</td><td>BOX-01</td><td>Shipment A</td><td class="selected">EXAMPLE-USA-456</td></tr>
+        </table>
+        <p><span class="red">1.</span> Match your original number. <span class="red">2.</span> Copy the shipment number from the <strong>same row</strong>.</p>
+        <div class="example">Example only — not a real package or tracking number.</div>
+      </div>
+    </div>
+    <p class="tip"><strong>What the Chinese labels mean:</strong> 已入库 = at the warehouse. 已出库 = left the warehouse. 退回 = returned. The seller's “delivered” scan can refer to delivery to the warehouse in China, not to your address in the United States.</p>
+  </section>
+
+  <section>
+    <h2><span class="step">3</span>Open the shipment's tracking link</h2>
+    <ol>
+      <li>Select <strong>集运列表</strong> (Combined shipments).</li>
+      <li>Find the shipment that matches the <strong>shipment name, box number, or shipment tracking number</strong> from Step 2. Check the recipient, too, if it is shown.</li>
+      <li>On that same shipment row, select the green <strong>跟踪</strong> (Track) button. It opens a tracking page in a new tab.</li>
+      <li>Check that the number on the tracking page matches the shipment tracking number from the portal.</li>
+    </ol>
+    <div class="visual" role="img" aria-label="Illustration showing the combined shipments menu and Track button">
+      <div class="visual-head">ILLUSTRATION — OPEN THE TRACKING LINK</div>
+      <div class="visual-body">
+        <div class="mock-menu"><span>出库包裹</span><span class="selected">集运列表</span></div>
+        <p class="arrow">↑ Choose 集运列表</p>
+        <table class="table">
+          <tr><th>Shipment</th><th>Box</th><th>Shipment tracking number</th><th>Tracking</th></tr>
+          <tr><td>Shipment A</td><td>BOX-01</td><td>EXAMPLE-USA-456</td><td><span class="green-button">跟踪</span> <span class="arrow">← Select</span></td></tr>
+        </table>
+        <div class="example">Example only — match your real row before selecting 跟踪.</div>
+      </div>
+    </div>
+    <p>The portal's <strong>跟踪</strong> link opens <strong>17TRACK</strong>, a tracking service that displays updates from carriers. It is not necessarily the carrier's own website.</p>
+    <p>If the button or shipment number is missing, ask the shipper for the shipment tracking number. Do not substitute the original seller's number.</p>
+  </section>
+
+  <section>
+    <h2><span class="step">4</span>Check whether it is in the USA</h2>
+    <ol>
+      <li>On the tracking page, look at the <strong>latest update</strong>. Read its <strong>date, place, and message</strong>.</li>
+      <li>Look for a place explicitly in the <strong>United States</strong>. “Arrived overseas” by itself does not say which country.</li>
+      <li>Check whether the package is still moving, out for delivery, or delivered. If an estimated delivery date is shown, remember it is only an estimate.</li>
+      <li>If a carrier name and a final delivery tracking number are shown, also check that number on the carrier's <strong>official website</strong>. This can have the clearest delivery details.</li>
+    </ol>
+    <div class="visual" role="img" aria-label="Illustration of the information to check on a carrier tracking page">
+      <div class="visual-head">ILLUSTRATION — CHECK THE LATEST UPDATE</div>
+      <div class="visual-body">
+        <div class="field">Tracking number: EXAMPLE-USA-456</div>
+        <p><strong>Latest update:</strong> <span class="red">Date + location + message</span> <span class="arrow">← Read all three</span></p>
+        <p><strong>Delivery estimate:</strong> If shown, it is an estimate.</p>
+        <p><strong>Final carrier / delivery number:</strong> Use the official carrier site if available.</p>
+        <div class="example">Example only — the actual tracking page may look different.</div>
+      </div>
+    </div>
+    <div class="status-grid">
+      <div>In transit</div><div>Still on the way. Check the latest location; it may or may not be in the USA yet.</div>
+      <div>Arrived in the USA</div><div>It has reached the United States, but may still need customs clearance and local delivery.</div>
+      <div>Out for delivery</div><div>The local carrier says it is on its way for delivery.</div>
+      <div>Delivered</div><div>The carrier reports delivery. Check the delivery location and recipient; contact the carrier or shipper if you cannot find it.</div>
+      <div>No information / exception</div><div>Check the number and carrier, try again later, or contact the shipper. Do not assume it has arrived.</div>
+    </div>
+    <p class="caption">For the tracking service's own explanations, see <a href="https://help.17track.net/hc/en-us/articles/37471096573337-Understanding-Tracking-Status-Main-Status-Substatus">17TRACK's tracking-status guide</a>.</p>
+  </section>
+
+  <section>
+    <h2>Quick checklist</h2>
+    <ol>
+      <li>Sign in to the shipping portal.</li>
+      <li>Match the <strong>seller's original number</strong> in <strong>出库包裹</strong>.</li>
+      <li>Copy the <strong>shipment name, box and shipment tracking number</strong> from the same row.</li>
+      <li>Find that shipment in <strong>集运列表</strong> and select <strong>跟踪</strong>.</li>
+      <li>Read the newest <strong>date, location and status</strong>. Confirm the USA is named.</li>
+    </ol>
+    <p class="tip"><strong>If you need help:</strong> Send Josh the original tracking number, the shipment tracking number, and a screenshot of the latest update. Do not send your password or a screenshot of the login form with your password.</p>
+  </section>
+  <footer>
+    Guide prepared November 30, 2026. Menu and button names were checked against the portal's public page and frontend files. The signed-in account screens were not available for screenshots, so the diagrams are labeled as illustrations and do not show live package data.
+  </footer>
+</main>
+</body>
+</html>
